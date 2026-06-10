@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midnight Glass Calculator</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <header class="calculator-header">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="sun-icon">Sun</span>
+                <span class="moon-icon">Moon</span>
+            </button>
+            <button class="history-toggle" id="historyToggle" aria-label="Toggle history">
+                <span>History</span>
+            </button>
+        </header>
+
+        <main class="calculator">
+            <div class="display">
+                <div class="operation-display" id="operationDisplay"></div>
+                <div class="input-display" id="inputDisplay">0</div>
+            </div>
+
+            <div class="buttons">
+                <button class="btn btn-special" data-action="clear">AC</button>
+                <button class="btn btn-special" data-action="delete">DEL</button>
+                <button class="btn btn-operator" data-action="percent">%</button>
+                <button class="btn btn-operator" data-action="toggle-sign">+/-</button>
+
+                <button class="btn btn-number" data-number="7">7</button>
+                <button class="btn btn-number" data-number="8">8</button>
+                <button class="btn btn-number" data-number="9">9</button>
+                <button class="btn btn-operator" data-operator="/">÷</button>
+
+                <button class="btn btn-number" data-number="4">4</button>
+                <button class="btn btn-number" data-number="5">5</button>
+                <button class="btn btn-number" data-number="6">6</button>
+                <button class="btn btn-operator" data-operator="*">×</button>
+
+                <button class="btn btn-number" data-number="1">1</button>
+                <button class="btn btn-number" data-number="2">2</button>
+                <button class="btn btn-number" data-number="3">3</button>
+                <button class="btn btn-operator" data-operator="-">-</button>
+
+                <button class="btn btn-number" data-number="0">0</button>
+                <button class="btn btn-number" data-number=".">.</button>
+                <button class="btn btn-equals" data-action="equals">=</button>
+                <button class="btn btn-operator" data-operator="+">+</button>
+            </div>
+        </main>
+
+        <aside class="history-sidebar" id="historySidebar">
+            <div class="history-header">
+                <h3>History</h3>
+                <button class="close-history" id="closeHistory" aria-label="Close history">×</button>
+            </div>
+            <div class="history-list" id="historyList">
+                <!-- History items will be added here dynamically -->
+            </div>
+            <button class="clear-history" id="clearHistory">Clear History</button>
+        </aside>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
